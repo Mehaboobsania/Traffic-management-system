@@ -1,0 +1,51 @@
+# Generated artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+*.class
+*.tmp
+*.temp
+*.bak
+*.backup
+*.sql~
+*.sql.bak
+*.log
+*.out
+*.pid
+*.sqlite
+*.sqlite3
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editor / OS artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Virtual environments and test caches
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build / packaging artifacts
+build/
+dist/
+*.egg-info/
+node_modules/
